@@ -1,6 +1,7 @@
 {
-  "dependencies": {
-    "@designcodeio/threeui": "^1.2.0"
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "wrangler": "^4.177.0"
